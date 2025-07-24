@@ -1,0 +1,40 @@
+Output example for a single entry:
+
+{
+   "author": "OCLC",
+   "entries": [
+      {
+         "kb:provider_uid": "areditions",
+         "kb:provider_name": "A-R Editions",
+         "kb:available_collections": "2",
+         "kb:selected_collections": "2",
+         "kb:available_entries": "1440",
+         "kb:selected_entries": "782",
+         "id": "http://worldcat.org/webservices/kb/rest/providers/areditions",
+         "links": [
+            {
+               "href": "https://rrimo.com",
+               "rel": "via"
+            },
+            {
+               "href": "http://worldcat.org/webservices/kb/rest/providers/areditions",
+               "rel": "self"
+            }
+         ],
+         "title": "A-R Editions"
+      }
+   ],
+   "id": "urn:uuid:0c7b4b16-1037-4a19-a311-cbc27cc2d0d5",
+   "links": [
+      {
+         "href": "http://emmaws-m1.prod.oclc.org/webservices/kb/rest/providers/search?institution_id=5640&itemsPerPage=1&orderBy=title%20asc&scope=my&search-type=search&startIndex=1",
+         "rel": "self"
+      }
+   ],
+   "title": "WorldCat KnowledgeBase Search: ",
+   "updated": "2025-07-24T21:03:01.317Z",
+   "os:itemsPerPage": "1",
+   "os:Query": "institution_id=5640&itemsPerPage=1&orderBy=title%20asc&scope=my&search-type=search&startIndex=1",
+   "os:startIndex": "1",
+   "os:totalResults": "271"
+}
