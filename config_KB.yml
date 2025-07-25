@@ -1,0 +1,10 @@
+auth_url: https://oauth.oclc.org/auth
+token_url: https://oauth.oclc.org/token
+#
+#
+# WorldCat Knowledge Base API
+scope: kbwcapi
+baseURL: https://worldcat.org/webservices/kb
+#
+# Enter your key on line 10 - in the format --> key: 1234abcd
+key: 
