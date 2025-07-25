@@ -13,7 +13,7 @@ import yaml
 f = csv.writer(open('AllProviders.csv', 'w', newline='', encoding='utf-8'), delimiter='\t', quotechar='"')
 
 # Identify column headings for that file
-f.writerow(('Provider Name'))
+f.writerow(('Provider Name',))
 
 
 # Access the config file data; enter the path according to where you've saved the files on your machine
@@ -49,7 +49,7 @@ with tqdm(total=totalPages, desc="Fetching Provider data", unit="page") as pbar:
 
       for entry in entries:
           provider = entry.get('kb:provider_name')
-          f.writerow((provider))
+          f.writerow((provider,))
 
       startIndex += itemsPerPage
       pbar.update(1)
